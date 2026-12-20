@@ -1,0 +1,30 @@
+{
+  "image": "assets/metal-atlas.png",
+  "pallet": "assets/pallet-front-empty.png",
+  "width": 1774,
+  "height": 887,
+  "viewBox": [
+    0,
+    0,
+    1048,
+    887
+  ],
+  "groups": [
+    {
+      "id": "brass",
+      "clip": "M100 135H315V255L271 700H26L132 255H100Z"
+    },
+    {
+      "id": "bronze",
+      "clip": "M318 135H512V255H507L515 700H281L328 255H318Z"
+    },
+    {
+      "id": "copper",
+      "clip": "M514 135H711V255H700L761 700H528L519 255H514Z"
+    },
+    {
+      "id": "aluminum",
+      "clip": "M715 135H915V255H902L1020 700H777L711 255H715Z"
+    }
+  ]
+}

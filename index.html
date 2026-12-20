@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1eb">
+  <meta name="description" content="Межрегиональный центр металлопроката — интерактивный каталог цветных металлов.">
+  <title>МЦМ — Межрегиональный центр металлопроката</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Перейти к каталогу</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="МЦМ — на первый экран"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>МЦМ<span class="brand-dot">.</span></span></a>
+    <span class="header-caption">Цветные металлы.<br>Основа больших решений.</span>
+    <nav class="header-nav" aria-label="Основная навигация"><a href="catalog/">Каталог <span>↗</span></a></nav>
+  </header>
+
+  <main id="pages">
+    <section class="page hero" id="home" aria-labelledby="hero-title">
+      <div class="page-copy">
+        <div class="eyebrow"><span class="tiny-cross">+</span> МЕТАЛЛ В ОСНОВЕ ВАШИХ ИДЕЙ</div>
+        <h1 id="hero-title">Межрегиональный<br>центр<br><span>металлопроката</span></h1>
+        <p class="intro">Четыре металла. Десятки возможностей.<br>Соберите свою поставку — шаг за шагом.</p>
+        <a class="primary-link" href="#catalog">Открыть каталог <span>↗</span></a>
+        <div class="hero-materials"><span>Латунь</span><span>Бронза</span><span>Медь</span><span>Алюминий</span></div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="scene-area" aria-label="Визуальная сборка металлопроката на паллете">
+    <div class="scene-heading"><span><i></i> ВАША ПОСТАВКА</span><span id="scene-count">00 <em>/ 04</em></span></div>
+    <div class="scene-container"><div id="scene" class="scene">
+      <div class="scene-orbit orbit-one"></div><div class="scene-orbit orbit-two"></div>
+      <div class="pallet-shadow"></div>
+      <div class="scene-axis axis-x"></div><div class="scene-axis axis-y"></div>
+      <div id="objects"></div>
+      <div class="scene-empty" id="scene-empty"><span class="empty-cross">+</span><span>Всё начинается<br>с основы</span></div>
+    </div></div>
+    <div class="scene-baseline"><span>01 / 04 МАТЕРИАЛА</span><span id="scene-status">Готов к сборке</span></div>
+    <div id="scene-error" role="alert" hidden>Не удалось загрузить изображения. Обновите страницу.</div>
+  </aside>
+
+  <div class="material-nav" aria-label="Перейти к металлу">
+    <a href="#brass" data-material="brass"><span class="material-dot brass"></span><span>Латунь</span><small>01</small></a>
+    <a href="#bronze" data-material="bronze"><span class="material-dot bronze"></span><span>Бронза</span><small>02</small></a>
+    <a href="#copper" data-material="copper"><span class="material-dot copper"></span><span>Медь</span><small>03</small></a>
+    <a href="#aluminum" data-material="aluminum"><span class="material-dot aluminum"></span><span>Алюминий</span><small>04</small></a>
+  </div>
+
+  <footer class="footer">
+    <div class="scroll-hint"><span class="mouse-icon"><i></i></span><span id="scroll-hint-text">Листайте вниз — собирайте поставку</span></div>
+    <div class="page-counter"><span id="page-number">01</span><span class="counter-line"></span><span id="page-total">06</span></div>
+    <div class="step-controls"><button id="previous" aria-label="Предыдущий экран" disabled>↑</button><button id="next" aria-label="Следующий экран">↓</button></div>
+  </footer>
+  <div class="progress-track" role="progressbar" aria-label="Прогресс просмотра" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
+  <span class="sr-only" id="page-announcement" aria-live="polite"></span>
+  <noscript><p class="no-script">Для интерактивного каталога включите JavaScript.</p></noscript>
+</body>
+</html>

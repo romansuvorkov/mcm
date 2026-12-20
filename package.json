@@ -1,0 +1,7 @@
+{
+  "name": "mcm-scroll-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "node server.mjs", "start": "node server.mjs", "build:catalog": "node scripts/build-catalog.mjs" }
+}

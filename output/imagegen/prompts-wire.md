@@ -1,0 +1,25 @@
+# Metal pallet concepts with wire
+
+Generated with the built-in image_gen tool, transparent_background=true.
+
+Flattened PNG concept atlases, not separate production assets. Inventory: pallet, four sheets, four round rods, four tubes, three ingots (aluminum/brass/bronze), one copper hexagonal bar, and four wire coils (aluminum/brass/bronze/copper). Total 21 elements. Sheets lie flat beneath products. No copper ingot. Individual exports and edge inspection remain necessary for website animation.
+
+## Standing wire coils — pallet-concept-05-wire.png
+
+```text
+Use case: product-mockup.
+EDIT the FIRST of the two referenced metal pallet concept images (the compact arrangement with copper sheet on top). The second reference is only context for the product family. Preserve the first reference's photorealistic style, wooden pallet, horizontal sheet stack, all existing metal products, camera, material colors and left-assembly/right-isolated-atlas format. EXPAND the composition/canvas as needed to ADD FOUR unmistakable coils of THIN metal WIRE: neutral silver aluminum, yellow gold brass, darker warm brown bronze, reddish orange copper. Each coil is a neat free-standing loop of many fine wire turns, with a tiny visible loose wire end; NOT thick tube rings, NOT solid toruses, no spools, no packaging. Put all four coils on top of the flat sheet stack on the assembled pallet, arranged so they do not hide the existing products. Allow a broader pallet and more breathing room to fit the objects. They can be at rear standing slightly tilted with natural contact, existing rods and tubes in middle, ingots at front.
+EXACT inventory for assembly: 1 wooden pallet; 4 flat horizontal metal sheets aluminum/brass/bronze/copper; 4 solid ROUND rods aluminum/brass/bronze/copper; 4 HOLLOW tubes aluminum/brass/bronze/copper; 3 cast trapezoidal INGOTS aluminum/brass/bronze ONLY; 1 copper HEXAGONAL solid bar; 4 WIRE COILS aluminum/brass/bronze/copper. Total 21 independently animatable objects including pallet. Absolutely NO copper ingot. No upright sheets.
+RIGHT REGION separated asset atlas must include the same 21 COMPLETE CUTOUTS, no touching or overlaps, generous transparent gutters. SIX organized rows: row 1 pallet; row 2 four flat sheets; row 3 four round rods; row 4 four hollow tubes; row 5 three ingots and copper hex bar; row 6 four wire coils in aluminum/brass/bronze/copper order. Keep every object fully inside image; no crops. Match orientation and soft upper-left studio light to the assembly. Highest priority new addition is all FOUR wire coils BOTH on the pallet and independently in the atlas. Genuine alpha transparency, no floor, no background, no text, no labels, no logos, no borders. Premium realistic industrial product photography. Wide landscape presentation with enough resolution for all components.
+```
+
+## Flat wire coils — pallet-concept-06-wire.png
+
+```text
+Use case: precise-object-edit.
+Edit target: attached pallet-concept-04-copper.png. Preserve its realistic industrial product photography, front-right elevated camera, silver aluminum sheet ON TOP of the flat four-sheet stack, pale wood pallet, material palette, all existing products, assembled view on LEFT and isolated atlas on RIGHT.
+Add FOUR distinct neat coils of thin WIRE, one aluminum silver, one brass yellow, one bronze warm dark brown, one copper reddish orange. This second variant has ALL FOUR COILS LYING FLAT horizontally on the metal sheets, like low circular wreaths of many fine individual wire strands. Open centers and fine wound-wire structure must be evident. No solid torus, no tubes, no bobbins. Make the pallet and sheet stack a little wider/deeper if necessary to create enough space for all products without clutter or hiding any item. Arrange the four low coils along the rear of the pallet in two pairs, long rods and tubes in the middle, three ingots at front. Every item rests on the sheets, no floating, no upright sheets.
+Inventory of assembled composition must be exactly: wooden pallet; 4 horizontal sheets aluminum/brass/bronze/copper; 4 solid ROUND rods aluminum/brass/bronze/copper; 4 HOLLOW tubes aluminum/brass/bronze/copper, with visibly open ends; 3 rough cast foundry ingots aluminum/brass/bronze ONLY; ONE copper solid HEXAGONAL bar, end has SIX sides; FOUR wire coils aluminum/brass/bronze/copper. NO copper ingot.
+Expand RIGHT atlas to SIX separated rows of complete uncropped objects with generous transparent gutters: row 1 bare pallet; row 2 four horizontal sheets; row 3 four round rods; row 4 four tubes; row 5 three ingots and copper hexagonal bar; row 6 four horizontally lying wire coils aluminum/brass/bronze/copper. Twenty-one isolated objects in total, no overlaps. The coils in the atlas must match the horizontal orientation in the assembly. All objects share consistent camera, soft upper left studio lighting and material finish. Preserve real alpha transparency with no checkerboard or background. No text, no labels, no decorative marks, no borders or watermark. Wide landscape concept sheet, ample room for all elements.
+```
+
