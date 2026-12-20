@@ -101,6 +101,29 @@ try {
   await pause(150);
   assert.equal(await evaluate('window.__mcm.page'), 3, 'Reduced motion skips flight');
   assert.equal(await evaluate('document.querySelectorAll(".flight-item").length'), 0);
+  for (const [width, height] of [[320,568], [375,667], [390,640], [430,740], [430,932], [600,700], [844,390]]) {
+    await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: true });
+    await pause(220);
+    for (let index = 0; index < 6; index++) {
+      await go(index);
+      const bounds = await evaluate(`(() => {
+        const copy = document.querySelectorAll('.page-copy')[${index}].getBoundingClientRect();
+        const scene = document.querySelector('.scene-area').getBoundingClientRect();
+        const nav = document.querySelector('.material-nav').getBoundingClientRect();
+        return {copy:copy.toJSON(),scene:scene.toJSON(),nav:nav.toJSON(),horizontal:document.documentElement.scrollWidth<=innerWidth};
+      })()`);
+      assert.equal(bounds.horizontal, true, `No horizontal overflow ${width}x${height} page ${index}`);
+      assert(bounds.scene.width > 80, `Pallet remains visible at ${width}x${height}`);
+      if (width <= 700) {
+        assert(bounds.scene.top >= bounds.copy.bottom + 5, `Scene overlaps content at ${width}x${height} page ${index}: ${JSON.stringify(bounds)}`);
+        assert(bounds.scene.bottom <= bounds.nav.top, `Scene overlaps material navigation at ${width}x${height}`);
+      } else {
+        assert(bounds.scene.left >= bounds.copy.right, `Landscape scene overlaps content at ${width}x${height}`);
+      }
+      if (index === 1) await shot(`mobile-layout-${width}x${height}`);
+    }
+  }
+  await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
   await send('Page.navigate', { url: 'http://127.0.0.1:4173/catalog/latun/prutok/' });
   await pause(500);
   assert.equal(await evaluate('document.querySelector("h1").textContent'), 'Латунный пруток');

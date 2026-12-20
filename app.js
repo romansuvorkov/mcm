@@ -133,7 +133,6 @@ function render() {
     sceneStatus.textContent = count === 4 ? 'Всё на своём месте' : count === 0 ? 'Готов к сборке' : 'Поставка собирается';
     stage.setAttribute('aria-label', `Сборка на паллете: размещено ${count} из четырёх групп металлов`);
   }
-  document.querySelector('#scene-empty').style.opacity = String(1 - clamp(position * 2));
   for (const group of groups) {
     const raw = clamp(position - group.material.order);
     const isFlying = flight?.active && flight.material.id === group.material.id;
@@ -196,6 +195,20 @@ async function setupScene() {
 }
 
 function resizeScene() {
+  // On portrait phones, reserve the space below the tallest screen's content.
+  // Keeping the same scene size on all screens also keeps flight targets stable.
+  if (matchMedia('(max-width: 700px) and (orientation: portrait)').matches) {
+    const contentBottom = Math.max(...pages.map(page => {
+      const copy = page.querySelector('.page-copy');
+      return copy.getBoundingClientRect().bottom - page.getBoundingClientRect().top;
+    }));
+    const navTop = document.querySelector('.material-nav').getBoundingClientRect().top;
+    const baseline = document.querySelector('.scene-baseline').offsetHeight;
+    const availableHeight = Math.max(0, navTop - contentBottom - baseline - 24);
+    stage.style.setProperty('--mobile-scene-width', `${Math.floor(availableHeight * 700 / 570)}px`);
+  } else {
+    stage.style.removeProperty('--mobile-scene-width');
+  }
   if (flight?.active) {
     flight.cancel();
     navigatingUntil = 0;
@@ -204,6 +217,8 @@ function resizeScene() {
   scheduleRender();
 }
 new ResizeObserver(resizeScene).observe(document.querySelector('.scene-container'));
+const copyObserver = new ResizeObserver(resizeScene);
+pages.forEach(page => copyObserver.observe(page.querySelector('.page-copy')));
 addEventListener('scroll', scheduleRender, { passive: true });
 addEventListener('scrollend', () => {
   if (flight?.active) return;
